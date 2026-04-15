@@ -1,0 +1,116 @@
+{
+  "last_updated": "2026-04-10 14:54:00",
+  "cash": 499.28,
+  "total_market_value": 14730.00,
+  "total_profit_today": 108.90,
+  "holdings": [
+    {
+      "code": "000001.SZ",
+      "name": "平安银行",
+      "shares": 100,
+      "cost": 11.05,
+      "price": 11.09,
+      "market_value": 1109.00,
+      "profit": 4.00,
+      "profit_pct": 0.36,
+      "stop_loss": null,
+      "take_profit": null,
+      "strategy": "长线",
+      "buy_date": "2026-04-01"
+    },
+    {
+      "code": "000420.SZ",
+      "name": "吉林化纤",
+      "shares": 400,
+      "cost": 5.00,
+      "price": 4.97,
+      "market_value": 1988.00,
+      "profit": -13.00,
+      "profit_pct": -0.65,
+      "stop_loss": 4.77,
+      "take_profit": 5.50,
+      "strategy": "V9尾盘",
+      "buy_date": "2026-04-10"
+    },
+    {
+      "code": "002408.SZ",
+      "name": "齐翔腾达",
+      "shares": 300,
+      "cost": 7.03,
+      "price": 7.01,
+      "market_value": 2103.00,
+      "profit": -5.00,
+      "profit_pct": -0.24,
+      "stop_loss": 6.66,
+      "take_profit": 7.73,
+      "strategy": "V9尾盘",
+      "buy_date": "2026-04-10"
+    },
+    {
+      "code": "600744.SH",
+      "name": "华银电力",
+      "shares": 500,
+      "cost": 7.30,
+      "price": 7.29,
+      "market_value": 3645.00,
+      "profit": -5.04,
+      "profit_pct": -0.14,
+      "stop_loss": 6.93,
+      "take_profit": 8.03,
+      "strategy": "V9尾盘",
+      "buy_date": "2026-04-10"
+    },
+    {
+      "code": "601318.SH",
+      "name": "中国平安",
+      "shares": 100,
+      "cost": 57.53,
+      "price": 58.81,
+      "market_value": 5881.00,
+      "profit": 127.94,
+      "profit_pct": 2.22,
+      "stop_loss": null,
+      "take_profit": null,
+      "strategy": "长线",
+      "buy_date": "2026-04-01"
+    }
+  ],
+  "closed_positions": [
+    {
+      "code": "600026.SH",
+      "name": "中远海能",
+      "shares": 100,
+      "cost": 26.16,
+      "sell_price": 24.07,
+      "profit": -209.26,
+      "profit_pct": -7.99,
+      "strategy": "美伊计划",
+      "buy_date": "2026-04-08",
+      "sell_date": "2026-04-10"
+    },
+    {
+      "code": "601872.SH",
+      "name": "招商轮船",
+      "shares": 100,
+      "cost": 20.31,
+      "sell_price": 18.98,
+      "profit": -132.99,
+      "profit_pct": -6.55,
+      "strategy": "美伊计划",
+      "buy_date": "2026-04-08",
+      "sell_date": "2026-04-10"
+    },
+    {
+      "code": "000062.SZ",
+      "name": "深圳华强",
+      "shares": 100,
+      "cost": 28.24,
+      "sell_price": 28.86,
+      "profit": 54.56,
+      "profit_pct": 1.93,
+      "strategy": "隔夜套利",
+      "buy_date": "2026-04-08",
+      "sell_date": "2026-04-09"
+    }
+  ]
+}

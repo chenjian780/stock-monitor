@@ -1,0 +1,37 @@
+{
+  "holdings": [],
+  "cash": 3954,
+  "daily_plan": {
+    "date": "20260414",
+    "candidates": [
+      {
+        "code": "000010.SZ",
+        "price": 4.13,
+        "score": 100
+      },
+      {
+        "code": "000026.SZ",
+        "price": 16.41,
+        "score": 100
+      },
+      {
+        "code": "000402.SZ",
+        "price": 3.06,
+        "score": 100
+      },
+      {
+        "code": "000612.SZ",
+        "price": 13.51,
+        "score": 100
+      },
+      {
+        "code": "000791.SZ",
+        "price": 8.0,
+        "score": 100
+      }
+    ],
+    "buy_time": "09:30",
+    "conditions": "高开<3%"
+  },
+  "date": "20260414"
+}
